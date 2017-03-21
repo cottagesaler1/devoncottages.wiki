@@ -1,1 +1,1 @@
-[url=http://cottagesontario.spruz.com]devon cottages[/url]
+<a href="http://cottagesontario.spruz.com">devon cottages</a>
